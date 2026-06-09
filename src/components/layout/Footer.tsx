@@ -72,7 +72,7 @@ export function Footer() {
                 LinkedIn
               </a>
             </li>
-            <li>
+            {/* <li>
               <a
                 href={CONTACT.github}
                 className="footer__link"
@@ -81,7 +81,7 @@ export function Footer() {
               >
                 GitHub
               </a>
-            </li>
+            </li> */}
           </ul>
         </div>
       </div>
