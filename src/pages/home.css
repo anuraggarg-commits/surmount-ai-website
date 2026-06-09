@@ -1,0 +1,265 @@
+/* ---------- Hero (orange, leads the page) ---------- */
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-orange);
+  color: #fff;
+}
+
+.hero.dot-grid {
+  /* Subtle lighter dot texture over the orange */
+  background-image: radial-gradient(rgba(255, 255, 255, 0.18) 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-color: var(--color-orange);
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    120% 90% at 50% 0%,
+    rgba(255, 255, 255, 0.12) 0%,
+    transparent 55%
+  );
+  pointer-events: none;
+}
+
+.hero__inner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-block: clamp(2rem, 1.4rem + 2.5vw, 3.5rem);
+}
+
+.hero__copy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+  max-width: 760px;
+}
+
+.hero .eyebrow {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.hero__title {
+  font-size: var(--text-6xl);
+  letter-spacing: var(--tracking-tighter);
+  font-weight: 800;
+  color: #fff;
+}
+
+.hero__accent {
+  color: var(--color-ink);
+}
+
+.hero__tagline {
+  font-size: clamp(1.35rem, 1rem + 1.6vw, 2rem);
+  font-weight: 700;
+  letter-spacing: var(--tracking-tight);
+  color: #fff;
+  line-height: var(--leading-snug);
+  max-width: 24ch;
+}
+
+.hero__desc {
+  font-size: clamp(1rem, 0.92rem + 0.4vw, 1.2rem);
+  color: rgba(255, 255, 255, 0.92);
+  line-height: var(--leading-snug);
+  max-width: 54ch;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+/* White button on the orange hero -> darken on hover so it stays visible */
+.hero .btn--on-ink:hover {
+  background: var(--color-ink);
+  color: #fff;
+}
+
+/* Outline button on the orange hero -> white outline */
+.hero .btn--outline {
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.6);
+}
+.hero .btn--outline:hover {
+  background: #fff;
+  color: var(--color-orange-dark);
+  border-color: #fff;
+}
+
+/* ---------- IT consulting & advisory band (centered) ---------- */
+.advisory-band {
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: clamp(1.5rem, 1.1rem + 2vw, 2.75rem);
+}
+
+.advisory-band__copy {
+  max-width: 640px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.advisory-band__title {
+  font-size: var(--text-4xl);
+  letter-spacing: var(--tracking-tight);
+  margin-top: 0.6rem;
+}
+
+.advisory-band__lead {
+  font-size: var(--text-lg);
+  color: var(--color-text-body);
+  line-height: var(--leading-snug);
+  margin-top: 0.75rem;
+  max-width: 56ch;
+}
+
+.feature-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin-block: 1.1rem;
+  text-align: left;
+}
+
+.feature-list li {
+  position: relative;
+  padding-left: 1.6rem;
+  color: var(--color-text-body);
+}
+
+.feature-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  background: var(--color-orange);
+  transform: rotate(45deg);
+}
+
+.advisory-band__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+/* ---------- Open-source tools grid (centered cards) ---------- */
+.tools-grid {
+  margin-top: clamp(1.5rem, 1.1rem + 1.5vw, 2.25rem);
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.1rem;
+}
+
+.tools-grid .card {
+  align-items: center;
+  text-align: center;
+}
+
+.tools-grid .card__link {
+  margin-top: 0.75rem;
+}
+
+/* ---------- Why (centered cards) ---------- */
+.why {
+  margin-top: clamp(1.5rem, 1.1rem + 1.5vw, 2.25rem);
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.1rem;
+}
+
+.why__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.4rem;
+  height: 100%;
+  padding: clamp(1.5rem, 1.1rem + 1.5vw, 2.25rem);
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+}
+
+.why__stat {
+  font-family: var(--font-mono);
+  font-size: clamp(2.5rem, 1.8rem + 2.5vw, 3.75rem);
+  font-weight: 600;
+  line-height: 1;
+  color: var(--color-orange);
+}
+
+.why__stat-label {
+  margin-bottom: 0.35rem;
+}
+
+.why__title {
+  font-size: var(--text-xl);
+}
+
+.why__card p {
+  color: var(--color-text-muted);
+  max-width: 42ch;
+}
+
+/* ---------- CTA banner ---------- */
+.cta-banner {
+  background: var(--color-ink);
+  color: #fff;
+}
+
+.cta-banner__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.25rem;
+  padding-block: clamp(2.5rem, 1.8rem + 3vw, 4.5rem);
+}
+
+.cta-banner__inner > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.1rem;
+}
+
+.cta-banner__title {
+  color: #fff;
+  font-size: var(--text-5xl);
+  max-width: 18ch;
+}
+
+.cta-banner__sub {
+  color: rgba(255, 255, 255, 0.82);
+  font-size: var(--text-lg);
+  max-width: 48ch;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .tools-grid,
+  .why {
+    grid-template-columns: 1fr;
+  }
+}

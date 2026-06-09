@@ -1,0 +1,73 @@
+/* Shared card system — used across Home and Offerings. */
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  height: 100%;
+  padding: 1.75rem;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  transition:
+    transform var(--duration-normal) var(--ease-out-expo),
+    border-color var(--duration-normal) ease,
+    box-shadow var(--duration-normal) ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: var(--color-border-strong);
+  box-shadow: var(--shadow-md);
+}
+
+.card__title {
+  font-size: var(--text-2xl);
+  letter-spacing: var(--tracking-tight);
+}
+
+.card__text {
+  color: var(--color-text-muted);
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+}
+
+.card__command {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  color: var(--color-on-ink);
+  background: var(--color-ink);
+  padding: 0.55rem 0.85rem;
+  border-radius: var(--radius-sm);
+  width: fit-content;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.card__link {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 600;
+  font-size: var(--text-sm);
+  color: var(--color-orange-dark);
+  width: fit-content;
+}
+
+.card__link span {
+  transition: transform var(--duration-fast) var(--ease-out-expo);
+}
+
+.card__link:hover span {
+  transform: translateX(4px);
+}
+
+/* Feature card — accented wide bento cell */
+.card--feature {
+  background: var(--color-orange-light);
+  border-color: #fde2c7;
+}
+
+.card--feature .card__title {
+  font-size: var(--text-3xl);
+}

@@ -1,0 +1,90 @@
+.btn {
+  --btn-gap: 0.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--btn-gap);
+  font-family: var(--font-sans);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  cursor: pointer;
+  border: 1px solid transparent;
+  border-radius: var(--radius-pill);
+  transition:
+    transform var(--duration-fast) var(--ease-out-expo),
+    background-color var(--duration-fast) ease,
+    border-color var(--duration-fast) ease,
+    color var(--duration-fast) ease,
+    box-shadow var(--duration-fast) ease;
+}
+
+.btn:active {
+  transform: translateY(1px) scale(0.99);
+}
+
+.btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Sizes */
+.btn--sm {
+  font-size: var(--text-sm);
+  padding: 0.45rem 0.9rem;
+}
+.btn--md {
+  font-size: var(--text-base);
+  padding: 0.7rem 1.4rem;
+}
+.btn--lg {
+  font-size: var(--text-lg);
+  padding: 0.9rem 1.8rem;
+}
+
+/* Primary — orange */
+.btn--primary {
+  background: var(--color-orange);
+  color: #fff;
+  box-shadow: 0 8px 20px -10px var(--color-orange-ring);
+}
+.btn--primary:hover {
+  background: var(--color-orange-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px -12px var(--color-orange-ring);
+}
+
+/* Outline */
+.btn--outline {
+  background: transparent;
+  color: var(--color-text);
+  border-color: var(--color-border-strong);
+}
+.btn--outline:hover {
+  border-color: var(--color-orange);
+  color: var(--color-orange-dark);
+  transform: translateY(-2px);
+}
+
+/* Ghost */
+.btn--ghost {
+  background: transparent;
+  color: var(--color-text);
+}
+.btn--ghost:hover {
+  background: var(--color-orange-light);
+  color: var(--color-orange-dark);
+}
+
+/* On dark/ink surfaces */
+.btn--on-ink {
+  background: #fff;
+  color: var(--color-ink);
+}
+.btn--on-ink:hover {
+  background: var(--color-orange);
+  color: #fff;
+  transform: translateY(-2px);
+}
