@@ -42,7 +42,7 @@ export const TOOLS: Tool[] = [
       'Runs in CI to catch drift early',
     ],
     stack: ['Python', 'CUDA', 'PyTorch', 'TensorFlow'],
-    repoUrl: 'https://github.com/surmount-ai/env-doctor', // TODO: confirm repo URL
+    repoUrl: 'https://github.com/mitulgarg/env-doctor', // TODO: confirm repo URL
   },
   {
     id: 'auto-anchor',
@@ -60,7 +60,7 @@ export const TOOLS: Tool[] = [
       'From zero to deployable in minutes',
     ],
     stack: ['AWS', 'Terraform', 'Jenkins', 'Google ADK'],
-    repoUrl: 'https://github.com/surmount-ai/auto-anchor', // TODO: confirm repo URL
+    repoUrl: 'https://github.com/Auto-Anchor/Auto-Anchor', // TODO: confirm repo URL
   },
 ]
 
